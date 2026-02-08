@@ -1,0 +1,97 @@
+@font-face {
+    font-family: f1;
+    src: url(Helvetica-Bold.woff2);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body{
+    height: 100%;
+    width: 100%;
+}
+
+#nav{
+    padding: 10px 30px;
+}
+
+#nav a{
+    font-family: f1;
+    font-size: 18px;
+    color: black;
+    text-decoration: none;
+    margin-right: 30px;
+}
+
+#main>h1{
+    font-size: 270px;
+    font-weight: 400;
+    padding-left: 60px;
+}
+
+#bottomleft {
+    font-family: f1;
+    width:300px;
+    position: absolute;
+    bottom: 13%;
+    left: 5%;
+    font-size: 20px;
+    font-weight: 300;
+}
+#bottomleft p{
+    font-size: 15px;
+    font-weight: 10;
+    font-family: none;
+    padding-top: 3px; 
+}
+
+#bottomleft h4{
+    padding-top: 4%;
+}
+
+#bottombar{
+    display: flex;
+    justify-content: space-between;
+    width:100%;
+    padding: 1% 5%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+#bottombar h1{
+    font-family: f1;
+    font-size: 20px;
+}
+
+#bottombar a{
+    font-family: f1;
+    font-size: 20px;
+    text-decoration: none;
+    color: black;
+}
+
+#first{
+    height: 300px;
+    position: absolute;
+    left: 38%;
+    bottom: 22%;
+}
+
+#second{
+    height: 350px;
+    position: absolute;
+    left: 56%;
+    bottom: 8%;
+}
+
+#third{
+    height: 400px;
+    position: absolute;
+    left: 70%;
+    bottom: 25%;
+}
